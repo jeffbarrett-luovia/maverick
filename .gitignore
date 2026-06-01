@@ -1,0 +1,10 @@
+data/
+.claude/
+.DS_Store
+__pycache__/
+*.pyc
+
+# throwaway exploration scripts
+explore_*.py
+add_vep_columns.py
+test_*.py
